@@ -9,7 +9,7 @@
 - Roda boba
 - Chave liga e desliga
 - Duas rodas
-- 2 motores e suas caixas
+- 2 motores 
 - 2 caixas de redução
 - 4 Parafusos grandes para caixa de redução
 - 4 parafusos pequenos com 4 espaçadores para roda boba
