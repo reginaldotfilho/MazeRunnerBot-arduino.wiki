@@ -81,7 +81,6 @@ ligar os fios ROxos nas portas digitais do arduino PWM 9 e 10 e puxar para o CI 
 
 ##fazer o teste de Robô: 
 
-### Código Teste:
 ###Enunciado:
 Fazer ele ir para frente,
 Pare,
