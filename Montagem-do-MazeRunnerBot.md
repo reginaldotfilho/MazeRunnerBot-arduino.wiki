@@ -1,4 +1,4 @@
-## Montagem do MazeRunnerBot
+## Chassis Robótica 2WD
 
 ### 1°passo:
 
