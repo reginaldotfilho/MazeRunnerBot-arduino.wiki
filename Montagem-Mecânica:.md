@@ -1,4 +1,6 @@
-## Chassis Robótica 2WD
+# Chassis Robótica 2WD
+
+## Montagem:
 
 ### 1°passo:
 
@@ -41,6 +43,51 @@ Passar os fios dos motores para o lado de cima da base
 
 ### 12°passo:
 ![6](https://github.com/user-attachments/assets/f3a86d68-f508-4405-98e8-69dc0a544067)
+
+# Ligação dos fios:
+
+### 1°passo: 
+Pegar o fio de alimentação das pilhas FIO VERMELHO (bateria) e ligar no no pino do interruptor no pino do meio COMUM do interruptor
+
+### 2°passo:
+Puxar um rabicho do interruptor do terminal, para o CI l293D ponte H (pino 8 Vs) FIO VERMELHO
+
+### 3°passo:
+ligar o GND da bateria na Ponte H (pino 4 CI L293D )e  no GND arduino, fio Preto
+
+### 4°passo: 
+Ligar o pino arduino VIN (fio Vermelho) na ponte H (pino 8 VS, do CI l293D)
+
+### 5°passo:
+
+Fazer os rabixos do GND dos pinos (4,5 e 13, 12 do CI l293D) pq temos que ligar a trilha de cima da proabord(rabixo Azuis para  gnd)
+
+### 6°passo:
+
+fazer os rabixos da porta 5V do arduino para o CI L293D na Pino 1, para ligar a trilha de cima da proabord(rabixo Branco para o 5V)
+
+### 7°passo:
+
+ligar o motor 1 nos pino 3 e 6(OUTPUT) do CI l293D, fios verde
+
+### 8°passo:
+ligar os fios laranjas nas portas digitais do arduino PWM 5 e 6  e mandar para o CI L293D nos pino  2 e 7 (input)fio laranja
+
+### 9°passo:
+ligar  o motor 2 nos pino 11 e 14 (OUTPUT) do CI L293D, FIOS AZUIS
+
+### 10°passo:
+ligar os fios ROxos nas portas digitais do arduino PWM 9 e 10 e puxar para o CI L293D nos pino 10 e 15 (input) FIO ROXO
+
+
+
+
+
+
+
+
+
+
 
 
 
