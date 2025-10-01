@@ -79,32 +79,7 @@ ligar  o motor 2 nos pino 11 e 14 (OUTPUT) do CI L293D, FIOS AZUIS
 ### 10°passo:
 ligar os fios ROxos nas portas digitais do arduino PWM 9 e 10 e puxar para o CI L293D nos pino 10 e 15 (input) FIO ROXO
 
-##fazer o teste de Robô: 
-
-###Enunciado:
-Fazer ele ir para frente,
-Pare,
-Dar Ré,
-Pare,
-180° Graus para direita,
-180° Graus para Esquerda.
-
-###Software usado: IDE ARDUINO
-
-### Código:
-
-
-
-
-
-
-
-
-
-
-.....
-
-# Ligação do sonar: 
+# Ligação do Sonar: 
 
 ### 1°passo:
 
