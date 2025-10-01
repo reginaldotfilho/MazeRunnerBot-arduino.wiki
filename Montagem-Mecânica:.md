@@ -104,7 +104,7 @@ Pare,
 
 .....
 
-# Ligar o sonar: 
+# Ligação do sonar: 
 
 ### 1°passo:
 
