@@ -1,10 +1,8 @@
 # Descrição do projeto: 
 
-Neste projeto prático, você vai criar um robô simples, capaz de navegar em um ambiente simulado, como um labirinto, detectando e desviando de obstáculos de forma automatizada. Para isso, será utilizado um sensor ultrassônico HC-SR04, que mede a distância à frente e decide quando mudar de direção automatica, garantindo um movimento sem colisões.
+Neste projeto de robótica educacional apresenta um robô móvel que utiliza um sensor ultrassônico HC-SR04, duas rodas motorizadas e é controlado por um microcontrolador (Arduino). A programação é feita em linguagem C, utilizando a biblioteca para facilitar a leitura do sensor ultrassônico.
 
 # Objetivo Principal
-O robô será construído sobre uma base com duas rodas acopladas a dois motores, permitindo locomoção para frente, para trás e curvas por meio do controle independente de cada motor.
 
-A detecção de obstáculos será realizada com o sensor HC-SR04, que calcula a distância até objetos próximos através da emissão e recepção de ondas ultrassônicas.
+O objetivo deste projeto é permitir que qualquer pessoa, especialmente iniciantes, aprenda na prática conceitos de robótica e programação, construindo um robô capaz de navegar em um labirinto e desviar de obstáculos de forma autônoma.
 
-O controle do robô será programado em linguagem C, utilizando a biblioteca distance-sensor de Tin Dao, que facilita a leitura dos dados do sensor. O programa deverá interpretar os valores retornados pelo sensor e aplicar uma lógica de decisão — seguir em frente, parar, dar ré ou desviar, controlando os motores para que o robô percorra o labirinto sem colidir com os obstáculos.
