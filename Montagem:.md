@@ -39,7 +39,9 @@
 
 ## Chassis Completo:
 
-<img width="2560" height="1440" alt="1 -" src="https://github.com/user-attachments/assets/b1b8a5cb-39e6-4d02-ae2c-a0bbd16a432b" />
+![1 -](https://github.com/user-attachments/assets/8cbbc11e-d917-4a1e-bfb6-314a8688cc74)
+
+
 
 
 # Ligação dos fios:
