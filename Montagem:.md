@@ -78,7 +78,7 @@ Ligar o sensor Sonar HC-SR04 ultrassônico,
 
 # Software:
 
-1. IDE Arduino
+### IDE Arduino
 Link: https://www.arduino.cc/en/software
 
 ### Passo a passo para baixar e instalar:
@@ -88,7 +88,8 @@ Link: https://www.arduino.cc/en/software
 4. Execute o instalador e siga as instruções para completar a instalação.
 5. Abra a IDE e verifique se funciona corretamente.
 
-2. Tinkercad
+
+### Tinkercad
 Link: https://www.tinkercad.com/
 
 ### Passo a passo para acessar:
