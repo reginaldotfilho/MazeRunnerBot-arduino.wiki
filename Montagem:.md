@@ -71,10 +71,31 @@ ligar os fios laranjas nas portas digitais do arduino PWM 5 e 6  e mandar para o
 ligar  o motor 2 nos pino 11 e 14 (OUTPUT) do CI L293D, FIOS AZUIS
 
 ## 10°passo:
-ligar os fios ROxos nas portas digitais do arduino PWM 9 e 10 e puxar para o CI L293D nos pino 10 e 15 (input) FIO ROXO
+ligar os fios Roxos nas portas digitais do arduino PWM 9 e 10 e puxar para o CI L293D nos pino 10 e 15 (input) FIO ROXO
 
 ## 11°passo:
 Ligar o sensor Sonar HC-SR04 ultrassônico,
+
+# Software:
+
+1. IDE Arduino
+Link: https://www.arduino.cc/en/software
+
+### Passo a passo para baixar e instalar:
+1. Acesse o link acima.
+2. Clique na versão correspondente ao seu sistema operacional (Windows, Mac ou Linux).
+3. Baixe o instalador.
+4. Execute o instalador e siga as instruções para completar a instalação.
+5. Abra a IDE e verifique se funciona corretamente.
+
+2. Tinkercad
+Link: https://www.tinkercad.com/
+
+### Passo a passo para acessar:
+1. Acesse o link acima.
+2. Clique em "Join Now" ou "Sign In".
+3. Crie uma conta gratuita ou entre com sua conta existente.
+4. No painel, escolha "Circuits" para criar e simular o esquema elétrico do robô.
 
 
 
