@@ -16,7 +16,16 @@
 - 2 rodas Econders
 - CI l239D
 
-# Software:
+# Ferramentas Físicas:
+
+- Ferro de solda.
+- Estanho para solda.
+- Chave de fenda ou philips.
+- Alicate de corte.
+- Multímetro.
+
+
+# Ferramentas Digitais :
 
 1. IDE Arduino,
 Link: https://www.arduino.cc/en/software
