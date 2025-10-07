@@ -15,3 +15,11 @@
 - 4 parafusos pequenos com 4 espaçadores para roda boba
 - 2 rodas Econders
 - CI l239D
+
+# Software:
+
+1. IDE Arduino,
+Link: https://www.arduino.cc/en/software
+
+2. Tinkercad,
+Link: https://www.tinkercad.com/
