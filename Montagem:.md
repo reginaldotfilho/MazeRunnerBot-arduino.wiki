@@ -47,40 +47,40 @@
 # Ligação dos fios:
 
 ## 1°passo: 
-Pegar o fio de alimentação das pilhas FIO VERMELHO (bateria) e ligar no no pino do interruptor no pino do meio COMUM do interruptor
+![1 -](https://github.com/user-attachments/assets/7981375d-f998-4b2c-bc11-3a8f95ba5028)
 
 ## 2°passo:
-Puxar um Jumper do interruptor do terminal, para o CI l293D ponte H (PINO 8 = VS) FIO VERMELHO
+![1 - (1)](https://github.com/user-attachments/assets/1ab1e29c-1715-43d4-8ef8-3f734d461188)
 
 ## 3°passo:
-ligar o GND da bateria na Ponte H (pino 4 CI L293D )e  puxar um jumper para GND do arduino, fio Preto
+![1 - (2)](https://github.com/user-attachments/assets/1eabba9f-8536-4141-afd0-630b933c9018)
 
 ## 4°passo: 
-Ligar o pino arduino VIN (fio Vermelho) na ponte H (pino 8 VS, do CI l293D)
+![1 - (3)](https://github.com/user-attachments/assets/6da398d7-0a4f-423c-a66f-db587c17b776)
 
 ## 5°passo:
 
-Fazer os jumpers do GND dos pinos (4,5 e 13, 12 do CI l293D) pq temos que ligar a trilha de cima da proabord(Jumpers Azuis para o GND)
+![1 - (4)](https://github.com/user-attachments/assets/600a05f2-e130-48b2-b884-fe26ee97d7e3)
 
 ## 6°passo:
 
-fazer os Jumpers da porta 5V do arduino para o CI L293D na (Pino 1, Enable), para ligar a trilha de cima da proabord(JUMPER Branco para o 5V)
+![1 - (5)](https://github.com/user-attachments/assets/ad707ed7-28f2-40f5-9a60-58eaf48a9b96)
 
 ## 7°passo:
 
-ligar o primeiro motor nos pino 3 e 6(OUTPUT) do CI l293D, fios verde
+![1 - (6)](https://github.com/user-attachments/assets/a9490900-3258-49b7-8174-6984409c8136)
 
 ## 8°passo:
-ligar os fios laranjas nas portas digitais do arduino PWM 5 e 6  e mandar para o CI L293D nos pino  2 e 7 (input)fio laranja
+![1 - (7)](https://github.com/user-attachments/assets/4ca35e2b-d670-4c2e-9cab-3866b2094e2a)
 
 ## 9°passo:
-ligar  o motor 2 nos pino 11 e 14 (OUTPUT) do CI L293D, FIOS AZUIS
+![1 - (8)](https://github.com/user-attachments/assets/d9114a08-b287-4365-9670-704da7704b29)
 
 ## 10°passo:
-ligar os fios Roxos nas portas digitais do arduino PWM 9 e 10 e puxar para o CI L293D nos pino 10 e 15 (input) FIO ROXO
+![1 - (9)](https://github.com/user-attachments/assets/5425a24d-9c06-4170-95db-94bbc8fe4a6b)
 
 ## 11°passo:
-Ligar o sensor Sonar HC-SR04 ultrassônico,
+![1 - (10)](https://github.com/user-attachments/assets/3d5668d3-58a8-4413-ac25-e7893b101625)
 
 # Software:
 
