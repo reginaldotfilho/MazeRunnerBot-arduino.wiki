@@ -44,7 +44,7 @@
 
 
 
-# Ligação dos fios:
+# Esquema Elétrico:
 
 ## 1°passo: 
 ![1 -](https://github.com/user-attachments/assets/7981375d-f998-4b2c-bc11-3a8f95ba5028)
