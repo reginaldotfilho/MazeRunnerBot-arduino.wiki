@@ -7,7 +7,7 @@
 /**
  Projeto Arduino - Robô com um sonar HC-SR04
  Nome: MazeRunnerBot
- @authores Reginaldo Filho , Anderson Wilmmer e Ryan Ferreira
+  @authores Reginaldo Filho , Anderson Wilmer e Ryan Ferreira
 */
 
 // Uso da biblioteca Distance-Sensor by Tin Dao (HC-SR04)
@@ -37,22 +37,17 @@ void loop() {
   if (distancia == sensor.NREADY) {
     return;
   }
-
  //Lógica do labirinto simples
-  Serial.print("Distância: ");
-  Serial.print(distancia);
-  Serial.println("cm");
- 
-  if(distancia == -2) {
-     parar();
-  } else if (distancia > 12) {
-    moverFrente();
+  Serial.println(distancia);
+  if(distancia < 10 && distancia != -2) {
+  parar();
+  delay(500);  
+  girarEsquerda();
+  delay(350);
   } else {
-    parar();
-    delay(500);
-    girarEsquerda();
-    delay(350);
+    moverFrente();
   }
+
 }
 
 //Funções para movimentação do robô
